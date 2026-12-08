@@ -1,5 +1,36 @@
 [
  {
+  "id": "2026-12-08T03-09-48Z-schedule",
+  "startedAt": "2026-12-08T03:09:48.947Z",
+  "finishedAt": "2026-12-08T03:12:47.720Z",
+  "trigger": "schedule",
+  "ok": true,
+  "newPosts": 15,
+  "model": "gpt-6-luna",
+  "promptVersion": "v1",
+  "counts": {
+   "read": 23503,
+   "india": 6288,
+   "candidates": 1619,
+   "tagged": 1619,
+   "eligible": 308,
+   "afterDedupe": 236,
+   "shown": 236,
+   "duplicates": 72,
+   "cityMismatch": 10
+  },
+  "perSource": {},
+  "llm": {
+   "calls": 59,
+   "cacheHits": 1560,
+   "failed": 0,
+   "input": 153419,
+   "cachedInput": 138932,
+   "output": 7262,
+   "costUsd": 0.00646902
+  }
+ },
+ {
   "id": "2026-12-07T08-55-04Z-schedule",
   "startedAt": "2026-12-07T08:55:04.008Z",
   "finishedAt": "2026-12-07T08:58:04.765Z",
