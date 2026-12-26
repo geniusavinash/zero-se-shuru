@@ -1,5 +1,37 @@
 [
  {
+  "id": "2026-12-26T18-20-04Z-schedule",
+  "startedAt": "2026-12-26T18:20:04.435Z",
+  "finishedAt": "2026-12-26T18:32:49.715Z",
+  "trigger": "schedule",
+  "ok": false,
+  "blockedReason": "only 50 posts would be shown (minimum 200)",
+  "newPosts": 0,
+  "model": "gpt-6-luna",
+  "promptVersion": "v1",
+  "counts": {
+   "read": 22997,
+   "india": 6033,
+   "candidates": 1566,
+   "tagged": 728,
+   "eligible": 56,
+   "afterDedupe": 50,
+   "shown": 50,
+   "duplicates": 6,
+   "cityMismatch": 5
+  },
+  "perSource": {},
+  "llm": {
+   "calls": 900,
+   "cacheHits": 728,
+   "failed": 300,
+   "input": 0,
+   "cachedInput": 0,
+   "output": 0,
+   "costUsd": 0
+  }
+ },
+ {
   "id": "2026-12-26T06-36-38Z-schedule",
   "startedAt": "2026-12-26T06:36:38.493Z",
   "finishedAt": "2026-12-26T06:48:54.543Z",
@@ -1861,37 +1893,6 @@
    "cachedInput": 28680,
    "output": 1994,
    "costUsd": 0.0019464000000000003
-  }
- },
- {
-  "id": "2026-11-25T22-42-49Z-schedule",
-  "startedAt": "2026-11-25T22:42:49.493Z",
-  "finishedAt": "2026-11-25T22:46:23.404Z",
-  "trigger": "schedule",
-  "ok": true,
-  "newPosts": 39,
-  "model": "gpt-6-luna",
-  "promptVersion": "v1",
-  "counts": {
-   "read": 23836,
-   "india": 6328,
-   "candidates": 1679,
-   "tagged": 1679,
-   "eligible": 320,
-   "afterDedupe": 293,
-   "shown": 293,
-   "duplicates": 27,
-   "cityMismatch": 12
-  },
-  "perSource": {},
-  "llm": {
-   "calls": 141,
-   "cacheHits": 1538,
-   "failed": 0,
-   "input": 361483,
-   "cachedInput": 334852,
-   "output": 19307,
-   "costUsd": 0.015665119999999994
   }
  }
 ]
